@@ -1,8 +1,5 @@
 API
 ===
 
-.. autosummary::
-    :toctree: generated
-    :recursive:
-
-    cool_code
+.. automodule:: cool_code
+    :members:
